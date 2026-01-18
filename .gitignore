@@ -1,0 +1,20 @@
+# Maven
+/target/
+
+# Allure
+/allure-results/
+/allure-report/
+
+# Logs
+*.log
+
+# IDEs
+/.idea/
+/.vscode/
+/.project
+/.classpath
+/.settings/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+FullName,Country,AccountType,Email,Password,ConfirmPassword
+Alejandro Rosas,Mexico,Engineer,alejandro.01@mail.com,Pass1234,Pass1234
+Ivan Lopez,Ireland,Private Job,ivan.lopez02@mail.com,Test12345,Test12345
+Maria Fernandez,Chile,Student,maria.fernandez03@mail.com,Secret123,Secret123
+Laura Soto,Argentina,Government Job,laura.soto04@mail.com,Clave1234,Clave1234
